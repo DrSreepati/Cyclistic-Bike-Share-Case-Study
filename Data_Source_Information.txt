@@ -1,0 +1,101 @@
+ CYCLISTIC BIKE SHARE CASE STUDY
+
+ DATA SOURCE INFORMATION
+
+Project Title:  
+Cyclistic Bike Share Case Study: How Does a Bike-Share Navigate Speedy Success?
+
+Author:  
+Dr. Sreepati Das
+
+Project Type:  
+Google Data Analytics Professional Certificate Capstone Project
+
+ DATASET SOURCE
+
+Dataset Name:  
+Divvy Trip Data (Cyclistic Historical Bike Share Data)
+
+Official Dataset Repository:  
+[https://divvy-tripdata.s3.amazonaws.com/](https://divvy-tripdata.s3.amazonaws.com/)
+
+Official Divvy Website:  
+[https://divvybikes.com/](https://divvybikes.com/)
+
+Data Coverage:  
+January 2023 – December 2023
+
+Number of Files Used:  
+12 Monthly ZIP Files
+
+File Format:  
+CSV
+
+Approximate Dataset Size:  
+More than 5.7 million trip records
+
+Geographical Coverage:  
+Chicago Metropolitan Area, Illinois, USA
+
+ DATA DESCRIPTION
+
+The dataset contains anonymized historical bike-share trip records collected from the Cyclistic (Divvy) bike-sharing system.
+
+Key variables include:
+
+- Ride ID
+- Rideable Type
+- Started At
+- Ended At
+- Start Station Name
+- End Station Name
+- Start Latitude
+- Start Longitude
+- End Latitude
+- End Longitude
+- Member/Casual Rider Type
+
+No personally identifiable information (PII) is included in the dataset.
+
+ PURPOSE OF DATASET
+
+The dataset was analyzed to investigate behavioural differences between annual members and casual riders.
+
+The findings were used to develop business recommendations aimed at increasing annual membership conversion rates.
+
+ TOOLS USED
+
+- Google Colab
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+ DATA PREPARATION
+
+The following preprocessing steps were completed before analysis:
+
+- Combined all monthly datasets
+- Converted datetime variables
+- Calculated ride length
+- Created day-of-week variable
+- Created month variable
+- Removed invalid ride durations
+- Removed duplicate records
+- Examined missing values
+
+ LICENSE AND ATTRIBUTION
+
+The original dataset is provided by Divvy Bikes and is publicly available through the official Divvy Trip Data Repository.
+
+This project is intended solely for educational, research, and portfolio purposes.
+
+Ownership of the original dataset remains with the respective data provider.
+
+Repository:  
+Cyclistic-Bike-Share-Case-Study
+
+Prepared by:  
+Dr. Sreepati Das  
+Google Data Analytics Professional Certificate
